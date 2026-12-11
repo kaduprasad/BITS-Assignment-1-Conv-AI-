@@ -17,7 +17,7 @@ Everything runs locally and offline: rule-based NLU, no API keys, no external se
 | Prasad Pralhad Kadu (coordinator) | 2025aa05195 | All modules: NLU, dialogue manager, CLI, verification engine, storage, API, tests, report | 100% |
 | Kongal Shivkumar | 2025aa05924 | - | - |
 | Manthena Sai Mani Koteswara Rao | 2024ad05067 | - | - |
-| Prabhat Tomar | 2025aa05851 | - | - |
+| Prabhat Tomar | 2025aa05851 | Designed and reviewed functional and edge-case test scenarios; evaluated multi-turn conversation handling, duplicate detection and implausible-sighting verification; reviewed test results and metrics; documented limitations and recommendations for improving system reliability. | 100% |
 
 Prasad Pralhad Kadu built, tested and demonstrated the whole system and narrates the video. The other members did not
 respond, so their fields are marked "-"; see `CONTRIBUTIONS.md`. Step by step run instructions are in `setup.md`.
