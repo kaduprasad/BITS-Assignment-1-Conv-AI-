@@ -1,0 +1,74 @@
+[
+  {
+    "id": "apis_cerana", "common_name": "Asian honey bee", "scientific_name": "Apis cerana", "group": "bee",
+    "aliases": ["asian honey bee", "indian honey bee", "eastern honey bee", "apis cerana", "cerana"],
+    "generic_terms": ["honey bee", "bee"],
+    "active_months": [1, 2, 3, 4, 5, 9, 10, 11, 12],
+    "regions": ["Deccan Plateau", "Western Ghats", "Western Himalaya"],
+    "elevation_m": [0, 2500], "active_hours": [6, 18], "rarity": "common", "max_count": 200
+  },
+  {
+    "id": "apis_dorsata", "common_name": "Giant honey bee", "scientific_name": "Apis dorsata", "group": "bee",
+    "aliases": ["giant honey bee", "rock bee", "apis dorsata", "dorsata"],
+    "generic_terms": ["honey bee", "bee"],
+    "active_months": [1, 2, 3, 4, 5, 10, 11, 12],
+    "regions": ["Deccan Plateau", "Western Ghats"],
+    "elevation_m": [0, 1200], "active_hours": [6, 19], "rarity": "common", "max_count": 500
+  },
+  {
+    "id": "apis_laboriosa", "common_name": "Himalayan cliff honey bee", "scientific_name": "Apis laboriosa", "group": "bee",
+    "aliases": ["himalayan cliff honey bee", "cliff honey bee", "himalayan honey bee", "apis laboriosa", "laboriosa"],
+    "generic_terms": ["honey bee", "bee"],
+    "active_months": [4, 5, 6, 7, 8, 9, 10],
+    "regions": ["Western Himalaya"],
+    "elevation_m": [1200, 4000], "active_hours": [7, 17], "rarity": "rare", "max_count": 100
+  },
+  {
+    "id": "xylocopa_latipes", "common_name": "Tropical carpenter bee", "scientific_name": "Xylocopa latipes", "group": "bee",
+    "aliases": ["tropical carpenter bee", "carpenter bee", "xylocopa latipes", "xylocopa"],
+    "generic_terms": ["bee"],
+    "active_months": [2, 3, 4, 5, 6, 9, 10, 11],
+    "regions": ["Deccan Plateau", "Western Ghats"],
+    "elevation_m": [0, 1500], "active_hours": [7, 18], "rarity": "uncommon", "max_count": 10
+  },
+  {
+    "id": "bombus_haemorrhoidalis", "common_name": "Himalayan bumblebee", "scientific_name": "Bombus haemorrhoidalis", "group": "bee",
+    "aliases": ["himalayan bumblebee", "bumblebee", "bumble bee", "bombus haemorrhoidalis", "bombus"],
+    "generic_terms": ["bee"],
+    "active_months": [4, 5, 6, 7, 8, 9],
+    "regions": ["Western Himalaya"],
+    "elevation_m": [1500, 4500], "active_hours": [6, 19], "rarity": "uncommon", "max_count": 30
+  },
+  {
+    "id": "danaus_chrysippus", "common_name": "Plain tiger", "scientific_name": "Danaus chrysippus", "group": "butterfly",
+    "aliases": ["plain tiger butterfly", "plain tiger", "african monarch", "danaus chrysippus", "danaus"],
+    "generic_terms": ["butterfly"],
+    "active_months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "regions": ["Deccan Plateau", "Western Ghats", "Western Himalaya"],
+    "elevation_m": [0, 2500], "active_hours": [8, 18], "rarity": "common", "max_count": 100
+  },
+  {
+    "id": "papilio_demoleus", "common_name": "Lime butterfly", "scientific_name": "Papilio demoleus", "group": "butterfly",
+    "aliases": ["lime butterfly", "lime swallowtail", "papilio demoleus", "demoleus"],
+    "generic_terms": ["butterfly", "swallowtail"],
+    "active_months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "regions": ["Deccan Plateau", "Western Ghats"],
+    "elevation_m": [0, 2000], "active_hours": [8, 18], "rarity": "common", "max_count": 50
+  },
+  {
+    "id": "troides_minos", "common_name": "Southern birdwing", "scientific_name": "Troides minos", "group": "butterfly",
+    "aliases": ["southern birdwing", "birdwing", "troides minos", "troides"],
+    "generic_terms": ["butterfly", "swallowtail"],
+    "active_months": [8, 9, 10, 11, 12],
+    "regions": ["Western Ghats"],
+    "elevation_m": [0, 1500], "active_hours": [8, 17], "rarity": "rare", "max_count": 10
+  },
+  {
+    "id": "macroglossum_stellatarum", "common_name": "Hummingbird hawk-moth", "scientific_name": "Macroglossum stellatarum", "group": "moth",
+    "aliases": ["hummingbird hawk moth", "hummingbird hawkmoth", "hummingbird moth", "hawk moth", "hawkmoth", "macroglossum stellatarum", "macroglossum"],
+    "generic_terms": ["moth"],
+    "active_months": [10, 11, 12, 1, 2, 3],
+    "regions": ["Western Himalaya", "Deccan Plateau"],
+    "elevation_m": [0, 3000], "active_hours": [6, 20], "rarity": "uncommon", "max_count": 15
+  }
+]

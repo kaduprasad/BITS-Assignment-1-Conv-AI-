@@ -1,0 +1,18 @@
+[
+  {"id": "PUN-01", "name": "Vetal Hill Meadow", "aliases": ["vetal hill meadow", "vetal meadow"], "generic_terms": ["vetal hill", "vetal", "pune"],
+   "region": "Deccan Plateau", "lat": 18.5286, "lon": 73.8197, "elevation_m": 760, "habitat": "grassland"},
+  {"id": "PUN-02", "name": "Pashan Lake Edge", "aliases": ["pashan lake edge", "pashan lake", "pashan"], "generic_terms": ["pune"],
+   "region": "Deccan Plateau", "lat": 18.5362, "lon": 73.7826, "elevation_m": 580, "habitat": "wetland margin"},
+  {"id": "PUN-03", "name": "Vetal Hill East Transect", "aliases": ["vetal hill east transect", "vetal hill east", "vetal east"], "generic_terms": ["vetal hill", "vetal", "pune"],
+   "region": "Deccan Plateau", "lat": 18.5301, "lon": 73.8235, "elevation_m": 740, "habitat": "scrub transect"},
+  {"id": "BLR-01", "name": "Hesaraghatta Grassland", "aliases": ["hesaraghatta grassland", "hesaraghatta"], "generic_terms": ["bengaluru", "bangalore"],
+   "region": "Deccan Plateau", "lat": 13.1500, "lon": 77.4900, "elevation_m": 880, "habitat": "grassland"},
+  {"id": "AGU-01", "name": "Agumbe Forest Edge", "aliases": ["agumbe forest edge", "agumbe"], "generic_terms": ["western ghats"],
+   "region": "Western Ghats", "lat": 13.5030, "lon": 75.0950, "elevation_m": 640, "habitat": "evergreen forest edge"},
+  {"id": "MUN-01", "name": "Munnar Tea Margins", "aliases": ["munnar tea margins", "munnar"], "generic_terms": ["western ghats"],
+   "region": "Western Ghats", "lat": 10.0889, "lon": 77.0595, "elevation_m": 1500, "habitat": "tea estate margin"},
+  {"id": "SHM-01", "name": "Shimla Glen Meadow", "aliases": ["shimla glen meadow", "shimla glen", "glen meadow"], "generic_terms": ["shimla", "himalaya"],
+   "region": "Western Himalaya", "lat": 31.0950, "lon": 77.1500, "elevation_m": 1800, "habitat": "montane meadow"},
+  {"id": "KUF-01", "name": "Kufri Alpine Slope", "aliases": ["kufri alpine slope", "kufri"], "generic_terms": ["shimla", "himalaya"],
+   "region": "Western Himalaya", "lat": 31.0980, "lon": 77.2650, "elevation_m": 2500, "habitat": "alpine slope"}
+]

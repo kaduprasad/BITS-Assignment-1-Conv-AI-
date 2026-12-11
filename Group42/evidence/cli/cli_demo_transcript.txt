@@ -1,0 +1,27 @@
+# Session cli-demo
+
+You: hello
+Bot: Hello! I am PolliCheck, the pollinator survey verification assistant. I can log a sighting, check it for duplicates or implausible details, and answer species or observer questions. What would you like to do?
+
+You: I saw 6 plain tigers at Hesaraghatta Grassland today at 11:15 with a photo, I am Asha
+Bot: Please confirm this sighting: 6 x Plain tiger (Danaus chrysippus) at BLR-01 Hesaraghatta Grassland on 2026-12-10 at 11:15, observer OBS-001 Asha Verma, evidence: photo. Shall I save and verify it? (yes / no)
+
+You: yes
+Bot: Saved as S-0007. Verification verdict: PLAUSIBLE (score 1.00). All checks passed: in season, within range, normal count, no duplicates. S-0007 is accepted.
+     [SUCCESS] save_sighting: Stored as S-0007
+     [SUCCESS] verify_sighting: S-0007 verdict PLAUSIBLE: status accepted
+
+You: another 2 at Pashan lake, same time
+Bot: Observer OBS-001 Asha Verma is remembered from this session. Reusing species, date, time from your last report (S-0007). Please confirm this sighting: 2 x Plain tiger (Danaus chrysippus) at PUN-02 Pashan Lake Edge on 2026-12-10 at 11:15, observer OBS-001 Asha Verma, evidence: none given. Shall I save and verify it? (yes / no)
+
+You: yes
+Bot: Saved as S-0008. Verification verdict: IMPLAUSIBLE (score 0.54). Findings: The same observer reported S-0007 at BLR-01, 718 km away and 0 min apart: that needs travel faster than 60 km/h. S-0008 is held for coordinator review (a coordinator can say 'approve S-0008' or 'reject S-0008').
+     [SUCCESS] save_sighting: Stored as S-0008
+     [PENDING_APPROVAL] verify_sighting: S-0008 verdict IMPLAUSIBLE: held as pending_review until a coordinator decides
+     [SIMULATED] notify_coordinator: Review alert prepared but not sent: no messaging channel in Phase I
+
+You: how reliable is Meera?
+Bot: OBS-003 Meera Nair: novice observer, reliability 0.45, 4 surveys completed. Reliability below 0.60 adds a review flag for uncommon and rare species.
+
+You: bye
+Bot: Goodbye, and thank you for surveying pollinators!

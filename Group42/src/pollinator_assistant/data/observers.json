@@ -1,0 +1,6 @@
+[
+  {"id": "OBS-001", "name": "Asha Verma", "aliases": ["asha verma", "asha"], "reliability": 0.92, "surveys_completed": 140, "level": "expert"},
+  {"id": "OBS-002", "name": "Rohan Iyer", "aliases": ["rohan iyer", "rohan"], "reliability": 0.78, "surveys_completed": 35, "level": "intermediate"},
+  {"id": "OBS-003", "name": "Meera Nair", "aliases": ["meera nair", "meera"], "reliability": 0.45, "surveys_completed": 4, "level": "novice"},
+  {"id": "OBS-004", "name": "Kabir Singh", "aliases": ["kabir singh", "kabir"], "reliability": 0.86, "surveys_completed": 80, "level": "experienced"}
+]

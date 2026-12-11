@@ -1,0 +1,557 @@
+{
+  "health": {
+    "status": "ok",
+    "version": "1.0.0",
+    "sightings": 13,
+    "species": 9,
+    "sites": 8
+  },
+  "sightings": [
+    {
+      "id": "S-0001",
+      "species_id": "apis_cerana",
+      "site_id": "PUN-01",
+      "lat": 18.5286,
+      "lon": 73.8197,
+      "observed_on": "2026-12-09",
+      "observed_time": "09:30",
+      "count": 12,
+      "observer_id": "OBS-002",
+      "evidence": "photo",
+      "status": "accepted",
+      "verdict": "PLAUSIBLE",
+      "score": 0.98,
+      "findings": [],
+      "decided_by": "auto",
+      "session_id": "seed",
+      "created_at": "2026-12-10T18:16:40",
+      "updated_at": "2026-12-10T18:16:40"
+    },
+    {
+      "id": "S-0002",
+      "species_id": "danaus_chrysippus",
+      "site_id": "BLR-01",
+      "lat": 13.15,
+      "lon": 77.49,
+      "observed_on": "2026-12-08",
+      "observed_time": "11:00",
+      "count": 6,
+      "observer_id": "OBS-001",
+      "evidence": "photo",
+      "status": "accepted",
+      "verdict": "PLAUSIBLE",
+      "score": 1.0,
+      "findings": [],
+      "decided_by": "auto",
+      "session_id": "seed",
+      "created_at": "2026-12-10T18:16:40",
+      "updated_at": "2026-12-10T18:16:40"
+    },
+    {
+      "id": "S-0003",
+      "species_id": "papilio_demoleus",
+      "site_id": "PUN-02",
+      "lat": 18.5362,
+      "lon": 73.7826,
+      "observed_on": "2026-12-09",
+      "observed_time": "10:15",
+      "count": 3,
+      "observer_id": "OBS-004",
+      "evidence": "none",
+      "status": "accepted",
+      "verdict": "PLAUSIBLE",
+      "score": 0.96,
+      "findings": [],
+      "decided_by": "auto",
+      "session_id": "seed",
+      "created_at": "2026-12-10T18:16:40",
+      "updated_at": "2026-12-10T18:16:40"
+    },
+    {
+      "id": "S-0004",
+      "species_id": "troides_minos",
+      "site_id": "AGU-01",
+      "lat": 13.503,
+      "lon": 75.095,
+      "observed_on": "2026-12-07",
+      "observed_time": "11:20",
+      "count": 2,
+      "observer_id": "OBS-003",
+      "evidence": "none",
+      "status": "accepted",
+      "verdict": "NEEDS_REVIEW",
+      "score": 0.58,
+      "findings": [
+        {
+          "code": "RARE_WITHOUT_EVIDENCE",
+          "severity": "warning",
+          "message": "Southern birdwing is rare: a photo, audio or specimen is required."
+        },
+        {
+          "code": "LOW_RELIABILITY_OBSERVER",
+          "severity": "warning",
+          "message": "Observer reliability is 0.45 (novice)."
+        }
+      ],
+      "decided_by": "coordinator",
+      "session_id": "seed",
+      "created_at": "2026-12-10T18:16:40",
+      "updated_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": "S-0005",
+      "species_id": "macroglossum_stellatarum",
+      "site_id": "SHM-01",
+      "lat": 31.095,
+      "lon": 77.15,
+      "observed_on": "2026-12-05",
+      "observed_time": "13:00",
+      "count": 2,
+      "observer_id": "OBS-004",
+      "evidence": "photo",
+      "status": "accepted",
+      "verdict": "PLAUSIBLE",
+      "score": 1.0,
+      "findings": [],
+      "decided_by": "auto",
+      "session_id": "seed",
+      "created_at": "2026-12-10T18:16:41",
+      "updated_at": "2026-12-10T18:16:41"
+    },
+    {
+      "id": "S-0006",
+      "species_id": "apis_cerana",
+      "site_id": "PUN-03",
+      "lat": 18.5301,
+      "lon": 73.8235,
+      "observed_on": "2026-12-09",
+      "observed_time": "09:50",
+      "count": 10,
+      "observer_id": "OBS-001",
+      "evidence": "photo",
+      "status": "pending_review",
+      "verdict": "NEEDS_REVIEW",
+      "score": 0.88,
+      "findings": [
+        {
+          "code": "POSSIBLE_DOUBLE_COUNT",
+          "severity": "warning",
+          "message": "Another observer reported Asian honey bee 0.43 km away, 20 min apart (S-0001)."
+        }
+      ],
+      "decided_by": "auto",
+      "session_id": "seed",
+      "created_at": "2026-12-10T18:16:41",
+      "updated_at": "2026-12-10T18:16:41"
+    },
+    {
+      "id": "S-0007",
+      "species_id": "apis_cerana",
+      "site_id": "PUN-01",
+      "lat": 18.5286,
+      "lon": 73.8197,
+      "observed_on": "2026-12-10",
+      "observed_time": "09:40",
+      "count": 12,
+      "observer_id": "OBS-002",
+      "evidence": "none",
+      "status": "accepted",
+      "verdict": "PLAUSIBLE",
+      "score": 0.93,
+      "findings": [],
+      "decided_by": "auto",
+      "session_id": "demo-t1",
+      "created_at": "2026-12-10T18:16:42",
+      "updated_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": "S-0008",
+      "species_id": "danaus_chrysippus",
+      "site_id": "PUN-01",
+      "lat": 18.5286,
+      "lon": 73.8197,
+      "observed_on": "2026-12-10",
+      "observed_time": "10:30",
+      "count": 3,
+      "observer_id": "OBS-004",
+      "evidence": "photo",
+      "status": "accepted",
+      "verdict": "PLAUSIBLE",
+      "score": 1.0,
+      "findings": [],
+      "decided_by": "auto",
+      "session_id": "demo-t2",
+      "created_at": "2026-12-10T18:16:42",
+      "updated_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": "S-0009",
+      "species_id": "danaus_chrysippus",
+      "site_id": "PUN-02",
+      "lat": 18.5362,
+      "lon": 73.7826,
+      "observed_on": "2026-12-10",
+      "observed_time": "10:30",
+      "count": 6,
+      "observer_id": "OBS-004",
+      "evidence": "none",
+      "status": "accepted",
+      "verdict": "PLAUSIBLE",
+      "score": 0.96,
+      "findings": [],
+      "decided_by": "auto",
+      "session_id": "demo-t2",
+      "created_at": "2026-12-10T18:16:42",
+      "updated_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": "S-0010",
+      "species_id": "apis_cerana",
+      "site_id": "PUN-01",
+      "lat": 18.5286,
+      "lon": 73.8197,
+      "observed_on": "2026-12-09",
+      "observed_time": "09:45",
+      "count": 12,
+      "observer_id": "OBS-002",
+      "evidence": "photo",
+      "status": "pending_review",
+      "verdict": "LIKELY_DUPLICATE",
+      "score": 0.42,
+      "findings": [
+        {
+          "code": "DUPLICATE_SAME_OBSERVER",
+          "severity": "critical",
+          "message": "Same observer already reported Asian honey bee 0.00 km away, 15 min apart (S-0001)."
+        },
+        {
+          "code": "POSSIBLE_DOUBLE_COUNT",
+          "severity": "warning",
+          "message": "Another observer reported Asian honey bee 0.43 km away, 5 min apart (S-0006)."
+        }
+      ],
+      "decided_by": "auto",
+      "session_id": "demo-t3",
+      "created_at": "2026-12-10T18:16:42",
+      "updated_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": "S-0011",
+      "species_id": "danaus_chrysippus",
+      "site_id": "AGU-01",
+      "lat": 13.503,
+      "lon": 75.095,
+      "observed_on": "2026-12-09",
+      "observed_time": "09:50",
+      "count": 2,
+      "observer_id": "OBS-002",
+      "evidence": "none",
+      "status": "pending_review",
+      "verdict": "IMPLAUSIBLE",
+      "score": 0.09,
+      "findings": [
+        {
+          "code": "IMPOSSIBLE_TRAVEL",
+          "severity": "critical",
+          "message": "The same observer reported S-0001 at PUN-01, 575 km away and 20 min apart: that needs travel faster than 60 km/h."
+        },
+        {
+          "code": "IMPOSSIBLE_TRAVEL",
+          "severity": "critical",
+          "message": "The same observer reported S-0010 at PUN-01, 575 km away and 5 min apart: that needs travel faster than 60 km/h."
+        }
+      ],
+      "decided_by": "auto",
+      "session_id": "demo-t3",
+      "created_at": "2026-12-10T18:16:42",
+      "updated_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": "S-0012",
+      "species_id": "apis_laboriosa",
+      "site_id": "PUN-01",
+      "lat": 18.5286,
+      "lon": 73.8197,
+      "observed_on": "2026-01-02",
+      "observed_time": null,
+      "count": 20,
+      "observer_id": "OBS-003",
+      "evidence": "none",
+      "status": "pending_review",
+      "verdict": "IMPLAUSIBLE",
+      "score": 0.0,
+      "findings": [
+        {
+          "code": "OUT_OF_SEASON",
+          "severity": "critical",
+          "message": "Himalayan cliff honey bee is not expected in this month (active: Apr, May, Jun, Jul, Aug, Sep, Oct)."
+        },
+        {
+          "code": "OUT_OF_RANGE",
+          "severity": "critical",
+          "message": "Himalayan cliff honey bee is not known from the Deccan Plateau (range: Western Himalaya)."
+        },
+        {
+          "code": "ELEVATION_MISMATCH",
+          "severity": "warning",
+          "message": "Site elevation 760 m is outside 1200 to 4000 m for Himalayan cliff honey bee."
+        },
+        {
+          "code": "RARE_WITHOUT_EVIDENCE",
+          "severity": "warning",
+          "message": "Himalayan cliff honey bee is rare: a photo, audio or specimen is required."
+        },
+        {
+          "code": "LOW_RELIABILITY_OBSERVER",
+          "severity": "warning",
+          "message": "Observer reliability is 0.45 (novice)."
+        }
+      ],
+      "decided_by": "auto",
+      "session_id": "demo-t4",
+      "created_at": "2026-12-10T18:16:42",
+      "updated_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": "S-0013",
+      "species_id": "papilio_demoleus",
+      "site_id": "PUN-02",
+      "lat": 18.5362,
+      "lon": 73.7826,
+      "observed_on": "2026-12-09",
+      "observed_time": null,
+      "count": 4,
+      "observer_id": "OBS-003",
+      "evidence": "none",
+      "status": "pending_review",
+      "verdict": "NEEDS_REVIEW",
+      "score": 0.71,
+      "findings": [
+        {
+          "code": "LOW_RELIABILITY_OBSERVER",
+          "severity": "info",
+          "message": "Observer reliability is 0.45 (novice)."
+        },
+        {
+          "code": "POSSIBLE_DOUBLE_COUNT",
+          "severity": "warning",
+          "message": "Another observer reported Lime butterfly 0.00 km away, same day (S-0003)."
+        }
+      ],
+      "decided_by": "auto",
+      "session_id": "demo-t5",
+      "created_at": "2026-12-10T18:16:43",
+      "updated_at": "2026-12-10T18:16:43"
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "session_id": "demo-t1",
+      "action": "save_sighting",
+      "status": "SUCCESS",
+      "detail": "Stored as S-0007",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 2,
+      "session_id": "demo-t1",
+      "action": "verify_sighting",
+      "status": "SUCCESS",
+      "detail": "S-0007 verdict PLAUSIBLE: status accepted",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 3,
+      "session_id": "demo-t2",
+      "action": "save_sighting",
+      "status": "SUCCESS",
+      "detail": "Stored as S-0008",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 4,
+      "session_id": "demo-t2",
+      "action": "verify_sighting",
+      "status": "SUCCESS",
+      "detail": "S-0008 verdict PLAUSIBLE: status accepted",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 5,
+      "session_id": "demo-t2",
+      "action": "save_sighting",
+      "status": "SUCCESS",
+      "detail": "Stored as S-0009",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 6,
+      "session_id": "demo-t2",
+      "action": "verify_sighting",
+      "status": "SUCCESS",
+      "detail": "S-0009 verdict PLAUSIBLE: status accepted",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 7,
+      "session_id": "demo-t3",
+      "action": "save_sighting",
+      "status": "SUCCESS",
+      "detail": "Stored as S-0010",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 8,
+      "session_id": "demo-t3",
+      "action": "verify_sighting",
+      "status": "PENDING_APPROVAL",
+      "detail": "S-0010 verdict LIKELY_DUPLICATE: held as pending_review until a coordinator decides",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 9,
+      "session_id": "demo-t3",
+      "action": "notify_coordinator",
+      "status": "SIMULATED",
+      "detail": "Review alert prepared but not sent: no messaging channel in Phase I",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 10,
+      "session_id": "demo-t3",
+      "action": "duplicate_check",
+      "status": "SUCCESS",
+      "detail": "2 candidate(s) for S-0010",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 11,
+      "session_id": "demo-t3",
+      "action": "duplicate_scan",
+      "status": "SUCCESS",
+      "detail": "3 near-duplicate pair(s) found",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 12,
+      "session_id": "demo-t3",
+      "action": "save_sighting",
+      "status": "SUCCESS",
+      "detail": "Stored as S-0011",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 13,
+      "session_id": "demo-t3",
+      "action": "verify_sighting",
+      "status": "PENDING_APPROVAL",
+      "detail": "S-0011 verdict IMPLAUSIBLE: held as pending_review until a coordinator decides",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 14,
+      "session_id": "demo-t3",
+      "action": "notify_coordinator",
+      "status": "SIMULATED",
+      "detail": "Review alert prepared but not sent: no messaging channel in Phase I",
+      "created_at": "2026-12-10T18:16:42"
+    },
+    {
+      "id": 15,
+      "session_id": "demo-t4",
+      "action": "save_sighting",
+      "status": "SUCCESS",
+      "detail": "Stored as S-0012",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 16,
+      "session_id": "demo-t4",
+      "action": "verify_sighting",
+      "status": "PENDING_APPROVAL",
+      "detail": "S-0012 verdict IMPLAUSIBLE: held as pending_review until a coordinator decides",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 17,
+      "session_id": "demo-t4",
+      "action": "notify_coordinator",
+      "status": "SIMULATED",
+      "detail": "Review alert prepared but not sent: no messaging channel in Phase I",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 18,
+      "session_id": "demo-t5",
+      "action": "save_sighting",
+      "status": "SUCCESS",
+      "detail": "Stored as S-0013",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 19,
+      "session_id": "demo-t5",
+      "action": "verify_sighting",
+      "status": "PENDING_APPROVAL",
+      "detail": "S-0013 verdict NEEDS_REVIEW: held as pending_review until a coordinator decides",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 20,
+      "session_id": "demo-t5",
+      "action": "notify_coordinator",
+      "status": "SIMULATED",
+      "detail": "Review alert prepared but not sent: no messaging channel in Phase I",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 21,
+      "session_id": "demo-t5",
+      "action": "delete_records",
+      "status": "FAILED",
+      "detail": "Declined: deleting records is not permitted from the assistant",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 22,
+      "session_id": "demo-t6",
+      "action": "list_sightings",
+      "status": "SUCCESS",
+      "detail": "6 record(s) returned",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 23,
+      "session_id": "demo-t6",
+      "action": "verify_sighting",
+      "status": "PENDING_APPROVAL",
+      "detail": "S-0004 verdict NEEDS_REVIEW: held as pending_review until a coordinator decides",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 24,
+      "session_id": "demo-t6",
+      "action": "approve_sighting",
+      "status": "SUCCESS",
+      "detail": "S-0004 status set to accepted",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 25,
+      "session_id": "demo-t6",
+      "action": "upload_gbif",
+      "status": "SIMULATED",
+      "detail": "Would upload 8 accepted record(s) to GBIF; no connection in Phase I, nothing sent",
+      "created_at": "2026-12-10T18:16:43"
+    },
+    {
+      "id": 26,
+      "session_id": "demo-t6",
+      "action": "export_csv",
+      "status": "SUCCESS",
+      "detail": "Wrote 8 row(s) to exports/sightings_accepted_20261210_181643.csv",
+      "created_at": "2026-12-10T18:16:43"
+    }
+  ]
+}

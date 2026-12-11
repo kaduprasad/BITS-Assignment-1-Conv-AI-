@@ -1,0 +1,10 @@
+[project]
+name = "pollicheck"
+version = "1.0.0"
+description = "Group 42: pollinator-habitat survey verification assistant (AIMLCZG521 Assignment 1 Phase I)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

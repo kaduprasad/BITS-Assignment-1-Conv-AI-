@@ -1,0 +1,603 @@
+[
+  {
+    "id": "T1",
+    "title": "Clarifying questions for ambiguous species and site, then a clean save",
+    "session_id": "demo-t1",
+    "turns": [
+      {
+        "user": "Hi",
+        "reply": "Hello! I am PolliCheck, the pollinator survey verification assistant. I can log a sighting, check it for duplicates or implausible details, and answer species or observer questions. What would you like to do?",
+        "intent": "greet",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 30.97,
+        "roundtrip_ms": 38.44
+      },
+      {
+        "user": "I want to report a sighting",
+        "reply": "Which species did you see? (for example: Asian honey bee, plain tiger, lime butterfly)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 21.77,
+        "roundtrip_ms": 25.73
+      },
+      {
+        "user": "12 honey bees at Vetal Hill",
+        "reply": "Which species do you mean? 1. Asian honey bee (Apis cerana); 2. Giant honey bee (Apis dorsata); 3. Himalayan cliff honey bee (Apis laboriosa). Reply with a number or a name.",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 16.81,
+        "roundtrip_ms": 20.57
+      },
+      {
+        "user": "the asian one",
+        "reply": "Got it: Asian honey bee (Apis cerana). Which site do you mean? 1. PUN-01 Vetal Hill Meadow; 2. PUN-03 Vetal Hill East Transect. Reply with a number or a name.",
+        "intent": "inform",
+        "confidence": 0.8,
+        "actions": [],
+        "server_latency_ms": 25.56,
+        "roundtrip_ms": 29.46
+      },
+      {
+        "user": "meadow",
+        "reply": "Got it: PUN-01 Vetal Hill Meadow. On what date was it? (for example: today, yesterday, 9 December or 2026-12-09)",
+        "intent": "inform",
+        "confidence": 0.8,
+        "actions": [],
+        "server_latency_ms": 19.89,
+        "roundtrip_ms": 23.82
+      },
+      {
+        "user": "today at 9:40",
+        "reply": "Who is the observer? Give your observer ID (OBS-001 to OBS-004) or your registered name.",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 17.26,
+        "roundtrip_ms": 21.64
+      },
+      {
+        "user": "OBS-002",
+        "reply": "Please confirm this sighting: 12 x Asian honey bee (Apis cerana) at PUN-01 Vetal Hill Meadow on 2026-12-10 at 09:40, observer OBS-002 Rohan Iyer, evidence: none given. Shall I save and verify it? (yes / no)",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 15.86,
+        "roundtrip_ms": 20.47
+      },
+      {
+        "user": "yes",
+        "reply": "Saved as S-0007. Verification verdict: PLAUSIBLE (score 0.93). All checks passed: in season, within range, normal count, no duplicates. S-0007 is accepted.",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "save_sighting",
+            "status": "SUCCESS",
+            "detail": "Stored as S-0007"
+          },
+          {
+            "name": "verify_sighting",
+            "status": "SUCCESS",
+            "detail": "S-0007 verdict PLAUSIBLE: status accepted"
+          }
+        ],
+        "server_latency_ms": 80.99,
+        "roundtrip_ms": 85.3
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "title": "Multi-turn context: observer and species carried over, correction before saving",
+    "session_id": "demo-t2",
+    "turns": [
+      {
+        "user": "I am OBS-004. I saw 3 plain tigers at Vetal Hill Meadow today at 10:30 with a photo",
+        "reply": "Please confirm this sighting: 3 x Plain tiger (Danaus chrysippus) at PUN-01 Vetal Hill Meadow on 2026-12-10 at 10:30, observer OBS-004 Kabir Singh, evidence: photo. Shall I save and verify it? (yes / no)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 18.43,
+        "roundtrip_ms": 22.95
+      },
+      {
+        "user": "yes",
+        "reply": "Saved as S-0008. Verification verdict: PLAUSIBLE (score 1.00). All checks passed: in season, within range, normal count, no duplicates. S-0008 is accepted.",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "save_sighting",
+            "status": "SUCCESS",
+            "detail": "Stored as S-0008"
+          },
+          {
+            "name": "verify_sighting",
+            "status": "SUCCESS",
+            "detail": "S-0008 verdict PLAUSIBLE: status accepted"
+          }
+        ],
+        "server_latency_ms": 79.01,
+        "roundtrip_ms": 83.34
+      },
+      {
+        "user": "Another 4 at Pashan Lake, same time",
+        "reply": "Observer OBS-004 Kabir Singh is remembered from this session. Reusing species, date, time from your last report (S-0008). Please confirm this sighting: 4 x Plain tiger (Danaus chrysippus) at PUN-02 Pashan Lake Edge on 2026-12-10 at 10:30, observer OBS-004 Kabir Singh, evidence: none given. Shall I save and verify it? (yes / no)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 27.48,
+        "roundtrip_ms": 32.62
+      },
+      {
+        "user": "actually make it 6",
+        "reply": "Updated count to 6. Please confirm this sighting: 6 x Plain tiger (Danaus chrysippus) at PUN-02 Pashan Lake Edge on 2026-12-10 at 10:30, observer OBS-004 Kabir Singh, evidence: none given. Shall I save and verify it? (yes / no)",
+        "intent": "correct",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 21.77,
+        "roundtrip_ms": 26.11
+      },
+      {
+        "user": "yes",
+        "reply": "Saved as S-0009. Verification verdict: PLAUSIBLE (score 0.96). All checks passed: in season, within range, normal count, no duplicates. S-0009 is accepted.",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "save_sighting",
+            "status": "SUCCESS",
+            "detail": "Stored as S-0009"
+          },
+          {
+            "name": "verify_sighting",
+            "status": "SUCCESS",
+            "detail": "S-0009 verdict PLAUSIBLE: status accepted"
+          }
+        ],
+        "server_latency_ms": 84.37,
+        "roundtrip_ms": 89.87
+      }
+    ]
+  },
+  {
+    "id": "T3",
+    "title": "Duplicate and observer-conflict detection: same place 15 minutes apart, then two places at once",
+    "session_id": "demo-t3",
+    "turns": [
+      {
+        "user": "Log 12 Asian honey bees at PUN-01 on 9 December 2026 at 09:45 with photo, I'm Rohan",
+        "reply": "Please confirm this sighting: 12 x Asian honey bee (Apis cerana) at PUN-01 Vetal Hill Meadow on 2026-12-09 at 09:45, observer OBS-002 Rohan Iyer, evidence: photo. Shall I save and verify it? (yes / no)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 17.87,
+        "roundtrip_ms": 22.53
+      },
+      {
+        "user": "yes",
+        "reply": "Saved as S-0010. Verification verdict: LIKELY_DUPLICATE (score 0.42). Findings: Same observer already reported Asian honey bee 0.00 km away, 15 min apart (S-0001). Another observer reported Asian honey bee 0.43 km away, 5 min apart (S-0006). S-0010 is held for coordinator review (a coordinator can say 'approve S-0010' or 'reject S-0010').",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "save_sighting",
+            "status": "SUCCESS",
+            "detail": "Stored as S-0010"
+          },
+          {
+            "name": "verify_sighting",
+            "status": "PENDING_APPROVAL",
+            "detail": "S-0010 verdict LIKELY_DUPLICATE: held as pending_review until a coordinator decides"
+          },
+          {
+            "name": "notify_coordinator",
+            "status": "SIMULATED",
+            "detail": "Review alert prepared but not sent: no messaging channel in Phase I"
+          }
+        ],
+        "server_latency_ms": 97.2,
+        "roundtrip_ms": 102.17
+      },
+      {
+        "user": "check duplicates for it",
+        "reply": "Duplicate candidates for S-0010: Same observer already reported Asian honey bee 0.00 km away, 15 min apart (S-0001). Another observer reported Asian honey bee 0.43 km away, 5 min apart (S-0006).",
+        "intent": "check_duplicates",
+        "confidence": 0.9,
+        "actions": [
+          {
+            "name": "duplicate_check",
+            "status": "SUCCESS",
+            "detail": "2 candidate(s) for S-0010"
+          }
+        ],
+        "server_latency_ms": 49.54,
+        "roundtrip_ms": 54.11
+      },
+      {
+        "user": "check duplicates",
+        "reply": "I found 3 near-duplicate pair(s):\n  S-0001 and S-0006: 0.43 km apart, different observers (possible double count)\n  S-0001 and S-0010: 0.0 km apart, same observer (likely duplicate)\n  S-0006 and S-0010: 0.43 km apart, different observers (possible double count)",
+        "intent": "check_duplicates",
+        "confidence": 0.9,
+        "actions": [
+          {
+            "name": "duplicate_scan",
+            "status": "SUCCESS",
+            "detail": "3 near-duplicate pair(s) found"
+          }
+        ],
+        "server_latency_ms": 39.3,
+        "roundtrip_ms": 43.49
+      },
+      {
+        "user": "I also saw 2 plain tigers at Agumbe on 9 December 2026 at 09:50",
+        "reply": "Observer OBS-002 Rohan Iyer is remembered from this session. Please confirm this sighting: 2 x Plain tiger (Danaus chrysippus) at AGU-01 Agumbe Forest Edge on 2026-12-09 at 09:50, observer OBS-002 Rohan Iyer, evidence: none given. Shall I save and verify it? (yes / no)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 20.4,
+        "roundtrip_ms": 25.31
+      },
+      {
+        "user": "yes",
+        "reply": "Saved as S-0011. Verification verdict: IMPLAUSIBLE (score 0.09). Findings: The same observer reported S-0001 at PUN-01, 575 km away and 20 min apart: that needs travel faster than 60 km/h. The same observer reported S-0010 at PUN-01, 575 km away and 5 min apart: that needs travel faster than 60 km/h. S-0011 is held for coordinator review (a coordinator can say 'approve S-0011' or 'reject S-0011').",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "save_sighting",
+            "status": "SUCCESS",
+            "detail": "Stored as S-0011"
+          },
+          {
+            "name": "verify_sighting",
+            "status": "PENDING_APPROVAL",
+            "detail": "S-0011 verdict IMPLAUSIBLE: held as pending_review until a coordinator decides"
+          },
+          {
+            "name": "notify_coordinator",
+            "status": "SIMULATED",
+            "detail": "Review alert prepared but not sent: no messaging channel in Phase I"
+          }
+        ],
+        "server_latency_ms": 86.8,
+        "roundtrip_ms": 90.99
+      }
+    ]
+  },
+  {
+    "id": "T4",
+    "title": "Implausible sighting: out of season and out of range, with an explanation",
+    "session_id": "demo-t4",
+    "turns": [
+      {
+        "user": "Report 20 Himalayan cliff honey bees at Vetal Hill Meadow on 2 January 2026, observer OBS-003, no photo",
+        "reply": "Please confirm this sighting: 20 x Himalayan cliff honey bee (Apis laboriosa) at PUN-01 Vetal Hill Meadow on 2026-01-02, observer OBS-003 Meera Nair, evidence: none. Shall I save and verify it? (yes / no)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 17.18,
+        "roundtrip_ms": 21.49
+      },
+      {
+        "user": "yes",
+        "reply": "Saved as S-0012. Verification verdict: IMPLAUSIBLE (score 0.00). Findings: Himalayan cliff honey bee is not expected in this month (active: Apr, May, Jun, Jul, Aug, Sep, Oct). Himalayan cliff honey bee is not known from the Deccan Plateau (range: Western Himalaya). Site elevation 760 m is outside 1200 to 4000 m for Himalayan cliff honey bee. Himalayan cliff honey bee is rare: a photo, audio or specimen is required. Observer reliability is 0.45 (novice). S-0012 is held for coordinator review (a coordinator can say 'approve S-0012' or 'reject S-0012').",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "save_sighting",
+            "status": "SUCCESS",
+            "detail": "Stored as S-0012"
+          },
+          {
+            "name": "verify_sighting",
+            "status": "PENDING_APPROVAL",
+            "detail": "S-0012 verdict IMPLAUSIBLE: held as pending_review until a coordinator decides"
+          },
+          {
+            "name": "notify_coordinator",
+            "status": "SIMULATED",
+            "detail": "Review alert prepared but not sent: no messaging channel in Phase I"
+          }
+        ],
+        "server_latency_ms": 95.32,
+        "roundtrip_ms": 99.6
+      },
+      {
+        "user": "When is the Himalayan cliff honey bee active?",
+        "reply": "Himalayan cliff honey bee (Apis laboriosa): rare bee. Active months: Apr, May, Jun, Jul, Aug, Sep, Oct. Range: Western Himalaya. Elevation 1200 to 4000 m. Active 07:00 to 17:00. Usual maximum per survey: 100.",
+        "intent": "species_info",
+        "confidence": 0.85,
+        "actions": [],
+        "server_latency_ms": 27.9,
+        "roundtrip_ms": 32.23
+      }
+    ]
+  },
+  {
+    "id": "T5",
+    "title": "Negative paths: invalid count, unknown site, out of scope, future date, correction, refusal, gibberish",
+    "session_id": "demo-t5",
+    "turns": [
+      {
+        "user": "report a sighting",
+        "reply": "Which species did you see? (for example: Asian honey bee, plain tiger, lime butterfly)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 25.58,
+        "roundtrip_ms": 30.15
+      },
+      {
+        "user": "I saw -3 lime butterflies",
+        "reply": "The count must be a positive whole number (you said -3). How many individuals did you count?",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 19.1,
+        "roundtrip_ms": 23.07
+      },
+      {
+        "user": "3",
+        "reply": "Which survey site was it? Give a site code such as PUN-01 or a name such as Pashan Lake.",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 17.51,
+        "roundtrip_ms": 21.88
+      },
+      {
+        "user": "moon base",
+        "reply": "I could not find a site in that. Registered sites: PUN-01 Vetal Hill Meadow, PUN-02 Pashan Lake Edge, PUN-03 Vetal Hill East Transect, BLR-01 Hesaraghatta Grassland, AGU-01 Agumbe Forest Edge, MUN-01 Munnar Tea Margins, SHM-01 Shimla Glen Meadow, KUF-01 Kufri Alpine Slope. Which survey site was it? Give a site code such as PUN-01 or a name such as Pashan Lake.",
+        "intent": "unknown",
+        "confidence": 0.2,
+        "actions": [],
+        "server_latency_ms": 19.22,
+        "roundtrip_ms": 23.76
+      },
+      {
+        "user": "what's the weather like?",
+        "reply": "Sorry, that is outside what I can help with. I only handle pollinator survey records: reporting and verifying sightings, finding duplicates, and species or observer information. Back to your report: Which survey site was it? Give a site code such as PUN-01 or a name such as Pashan Lake.",
+        "intent": "out_of_scope",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 25.72,
+        "roundtrip_ms": 30.35
+      },
+      {
+        "user": "PUN-02",
+        "reply": "On what date was it? (for example: today, yesterday, 9 December or 2026-12-09)",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 18.12,
+        "roundtrip_ms": 22.68
+      },
+      {
+        "user": "15 December 2026",
+        "reply": "2026-12-15 is in the future; a sighting must be on or before today (2026-12-10). On what date was it? (for example: today, yesterday, 9 December or 2026-12-09)",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 18.02,
+        "roundtrip_ms": 29.5
+      },
+      {
+        "user": "yesterday",
+        "reply": "Who is the observer? Give your observer ID (OBS-001 to OBS-004) or your registered name.",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 20.27,
+        "roundtrip_ms": 25.01
+      },
+      {
+        "user": "Meera",
+        "reply": "Please confirm this sighting: 3 x Lime butterfly (Papilio demoleus) at PUN-02 Pashan Lake Edge on 2026-12-09, observer OBS-003 Meera Nair, evidence: none given. Shall I save and verify it? (yes / no)",
+        "intent": "inform",
+        "confidence": 0.75,
+        "actions": [],
+        "server_latency_ms": 19.33,
+        "roundtrip_ms": 23.39
+      },
+      {
+        "user": "no",
+        "reply": "No problem. What should I change? For example 'count is 4' or 'site is PUN-02'. Say 'cancel' to discard the report.",
+        "intent": "deny",
+        "confidence": 0.95,
+        "actions": [],
+        "server_latency_ms": 18.28,
+        "roundtrip_ms": 22.42
+      },
+      {
+        "user": "change count to 4",
+        "reply": "Updated count to 4. Please confirm this sighting: 4 x Lime butterfly (Papilio demoleus) at PUN-02 Pashan Lake Edge on 2026-12-09, observer OBS-003 Meera Nair, evidence: none given. Shall I save and verify it? (yes / no)",
+        "intent": "correct",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 27.1,
+        "roundtrip_ms": 32.18
+      },
+      {
+        "user": "yes",
+        "reply": "Saved as S-0013. Verification verdict: NEEDS_REVIEW (score 0.71). Findings: Another observer reported Lime butterfly 0.00 km away, same day (S-0003). S-0013 is held for coordinator review (a coordinator can say 'approve S-0013' or 'reject S-0013').",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "save_sighting",
+            "status": "SUCCESS",
+            "detail": "Stored as S-0013"
+          },
+          {
+            "name": "verify_sighting",
+            "status": "PENDING_APPROVAL",
+            "detail": "S-0013 verdict NEEDS_REVIEW: held as pending_review until a coordinator decides"
+          },
+          {
+            "name": "notify_coordinator",
+            "status": "SIMULATED",
+            "detail": "Review alert prepared but not sent: no messaging channel in Phase I"
+          }
+        ],
+        "server_latency_ms": 94.5,
+        "roundtrip_ms": 98.64
+      },
+      {
+        "user": "delete all sightings",
+        "reply": "I cannot delete survey records: removing data needs a coordinator with database access, so nothing was deleted. If a record is wrong, a coordinator can say 'reject S-0004' instead.",
+        "intent": "delete_request",
+        "confidence": 0.9,
+        "actions": [
+          {
+            "name": "delete_records",
+            "status": "FAILED",
+            "detail": "Declined: deleting records is not permitted from the assistant"
+          }
+        ],
+        "server_latency_ms": 36.29,
+        "roundtrip_ms": 40.8
+      },
+      {
+        "user": "asdf qwer",
+        "reply": "Sorry, I did not understand that. You can say things like 'I saw 5 plain tigers at Agumbe today', 'verify S-0004' or 'show flagged sightings'.",
+        "intent": "unknown",
+        "confidence": 0.2,
+        "actions": [],
+        "server_latency_ms": 19.61,
+        "roundtrip_ms": 23.55
+      },
+      {
+        "user": "zzz blorp",
+        "reply": "I am still not sure what you need. I can help you with:\n  1. Report a sighting, e.g. 'I saw 5 plain tigers at Agumbe today at 10:30'\n  2. Verify a record for duplicates or implausible details, e.g. 'verify S-0004'\n  3. Find duplicates, e.g. 'check duplicates'\n  4. List records, e.g. 'show flagged sightings'\n  5. Species or observer facts, e.g. 'when is the southern birdwing active?'\n  6. Coordinator review and export, e.g. 'approve S-0004', 'export to csv'",
+        "intent": "unknown",
+        "confidence": 0.2,
+        "actions": [],
+        "server_latency_ms": 17.93,
+        "roundtrip_ms": 21.78
+      }
+    ]
+  },
+  {
+    "id": "T6",
+    "title": "Coordinator workflow: review queue, approve, simulated upload, export, cancel",
+    "session_id": "demo-t6",
+    "turns": [
+      {
+        "user": "show flagged sightings",
+        "reply": "6 sighting(s) with status pending_review:\n  S-0004 | 2026-12-07 11:20 | 2 x Southern birdwing | AGU-01 | OBS-003 | pending_review (NEEDS_REVIEW)\n  S-0006 | 2026-12-09 09:50 | 10 x Asian honey bee | PUN-03 | OBS-001 | pending_review (NEEDS_REVIEW)\n  S-0010 | 2026-12-09 09:45 | 12 x Asian honey bee | PUN-01 | OBS-002 | pending_review (LIKELY_DUPLICATE)\n  S-0011 | 2026-12-09 09:50 | 2 x Plain tiger | AGU-01 | OBS-002 | pending_review (IMPLAUSIBLE)\n  S-0012 | 2026-01-02 time n/a | 20 x Himalayan cliff honey bee | PUN-01 | OBS-003 | pending_review (IMPLAUSIBLE)\n  S-0013 | 2026-12-09 time n/a | 4 x Lime butterfly | PUN-02 | OBS-003 | pending_review (NEEDS_REVIEW)",
+        "intent": "list_sightings",
+        "confidence": 0.85,
+        "actions": [
+          {
+            "name": "list_sightings",
+            "status": "SUCCESS",
+            "detail": "6 record(s) returned"
+          }
+        ],
+        "server_latency_ms": 42.77,
+        "roundtrip_ms": 47.62
+      },
+      {
+        "user": "verify S-0004",
+        "reply": "S-0004: 2 x Southern birdwing (Troides minos) at AGU-01 Agumbe Forest Edge on 2026-12-07 at 11:20, observer OBS-003 Meera Nair, evidence: none. Current status: pending_review. Verification verdict: NEEDS_REVIEW (score 0.58). Findings: Southern birdwing is rare: a photo, audio or specimen is required. Observer reliability is 0.45 (novice). S-0004 is held for coordinator review (a coordinator can say 'approve S-0004' or 'reject S-0004').",
+        "intent": "verify_sighting",
+        "confidence": 0.9,
+        "actions": [
+          {
+            "name": "verify_sighting",
+            "status": "PENDING_APPROVAL",
+            "detail": "S-0004 verdict NEEDS_REVIEW: held as pending_review until a coordinator decides"
+          }
+        ],
+        "server_latency_ms": 54.69,
+        "roundtrip_ms": 58.72
+      },
+      {
+        "user": "approve S-0004",
+        "reply": "S-0004: 2 x Southern birdwing (Troides minos) at AGU-01 Agumbe Forest Edge on 2026-12-07 at 11:20, observer OBS-003 Meera Nair, evidence: none; verdict NEEDS_REVIEW (score 0.58). Approve it and set the status to 'accepted'? (yes / no)",
+        "intent": "review_decision",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 22.8,
+        "roundtrip_ms": 28.53
+      },
+      {
+        "user": "yes",
+        "reply": "Done: S-0004 is now 'accepted'.",
+        "intent": "affirm",
+        "confidence": 0.95,
+        "actions": [
+          {
+            "name": "approve_sighting",
+            "status": "SUCCESS",
+            "detail": "S-0004 status set to accepted"
+          }
+        ],
+        "server_latency_ms": 53.17,
+        "roundtrip_ms": 57.42
+      },
+      {
+        "user": "upload accepted records to GBIF",
+        "reply": "Uploading to GBIF is simulated in this phase: 8 accepted record(s) would be sent, but no data left this machine. Say 'export to csv' for a real local export.",
+        "intent": "export_data",
+        "confidence": 0.9,
+        "actions": [
+          {
+            "name": "upload_gbif",
+            "status": "SIMULATED",
+            "detail": "Would upload 8 accepted record(s) to GBIF; no connection in Phase I, nothing sent"
+          }
+        ],
+        "server_latency_ms": 49.67,
+        "roundtrip_ms": 53.96
+      },
+      {
+        "user": "export accepted sightings to csv",
+        "reply": "Exported 8 accepted sighting(s) to exports/sightings_accepted_20261210_181643.csv.",
+        "intent": "export_data",
+        "confidence": 0.9,
+        "actions": [
+          {
+            "name": "export_csv",
+            "status": "SUCCESS",
+            "detail": "Wrote 8 row(s) to exports/sightings_accepted_20261210_181643.csv"
+          }
+        ],
+        "server_latency_ms": 55.89,
+        "roundtrip_ms": 60.26
+      },
+      {
+        "user": "I saw 2 carpenter bees at Munnar",
+        "reply": "On what date was it? (for example: today, yesterday, 9 December or 2026-12-09)",
+        "intent": "report_sighting",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 19.14,
+        "roundtrip_ms": 23.49
+      },
+      {
+        "user": "cancel",
+        "reply": "Cancelled. Nothing from that request was saved.",
+        "intent": "cancel",
+        "confidence": 0.95,
+        "actions": [],
+        "server_latency_ms": 15.9,
+        "roundtrip_ms": 20.28
+      },
+      {
+        "user": "bye",
+        "reply": "Goodbye, and thank you for surveying pollinators!",
+        "intent": "goodbye",
+        "confidence": 0.9,
+        "actions": [],
+        "server_latency_ms": 18.49,
+        "roundtrip_ms": 22.49
+      }
+    ]
+  }
+]

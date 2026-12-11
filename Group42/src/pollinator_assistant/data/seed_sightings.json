@@ -1,0 +1,8 @@
+[
+  {"species_id": "apis_cerana", "site_id": "PUN-01", "observed_on": "2026-12-09", "observed_time": "09:30", "count": 12, "observer_id": "OBS-002", "evidence": "photo"},
+  {"species_id": "danaus_chrysippus", "site_id": "BLR-01", "observed_on": "2026-12-08", "observed_time": "11:00", "count": 6, "observer_id": "OBS-001", "evidence": "photo"},
+  {"species_id": "papilio_demoleus", "site_id": "PUN-02", "observed_on": "2026-12-09", "observed_time": "10:15", "count": 3, "observer_id": "OBS-004", "evidence": "none"},
+  {"species_id": "troides_minos", "site_id": "AGU-01", "observed_on": "2026-12-07", "observed_time": "11:20", "count": 2, "observer_id": "OBS-003", "evidence": "none"},
+  {"species_id": "macroglossum_stellatarum", "site_id": "SHM-01", "observed_on": "2026-12-05", "observed_time": "13:00", "count": 2, "observer_id": "OBS-004", "evidence": "photo"},
+  {"species_id": "apis_cerana", "site_id": "PUN-03", "observed_on": "2026-12-09", "observed_time": "09:50", "count": 10, "observer_id": "OBS-001", "evidence": "photo"}
+]

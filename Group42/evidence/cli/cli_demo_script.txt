@@ -1,0 +1,8 @@
+# CLI demo: a report, context reuse ("another ... same time"), the impossible-travel check, an observer question
+hello
+I saw 6 plain tigers at Hesaraghatta Grassland today at 11:15 with a photo, I am Asha
+yes
+another 2 at Pashan lake, same time
+yes
+how reliable is Meera?
+bye

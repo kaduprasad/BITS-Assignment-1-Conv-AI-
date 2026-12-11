@@ -1,0 +1,534 @@
+{
+  "intent": {
+    "n": 76,
+    "classes": 19,
+    "accuracy": 0.934,
+    "macro_f1": 0.933,
+    "per_class": {
+      "affirm": {
+        "precision": 1.0,
+        "recall": 0.667,
+        "f1": 0.8,
+        "support": 3
+      },
+      "cancel": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      },
+      "check_duplicates": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "correct": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.857,
+        "support": 4
+      },
+      "delete_request": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "deny": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "export_data": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "goodbye": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "greet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "help": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "inform": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.667,
+        "support": 4
+      },
+      "list_sightings": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      "observer_info": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      },
+      "out_of_scope": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.889,
+        "support": 5
+      },
+      "report_sighting": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.947,
+        "support": 10
+      },
+      "review_decision": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "species_info": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "unknown": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.571,
+        "support": 2
+      },
+      "verify_sighting": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      }
+    },
+    "errors": [
+      {
+        "text": "there were 2 hummingbird hawk moths at Shimla today",
+        "gold": "report_sighting",
+        "predicted": "inform"
+      },
+      {
+        "text": "write me a poem about bees",
+        "gold": "out_of_scope",
+        "predicted": "inform"
+      },
+      {
+        "text": "yep, looks good",
+        "gold": "affirm",
+        "predicted": "unknown"
+      },
+      {
+        "text": "actually it was 7",
+        "gold": "correct",
+        "predicted": "unknown"
+      },
+      {
+        "text": "last Tuesday morning",
+        "gold": "inform",
+        "predicted": "unknown"
+      }
+    ]
+  },
+  "verification": {
+    "n": 26,
+    "category_accuracy": 0.923,
+    "flag_accuracy": 0.923,
+    "duplicate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "implausible": {
+      "precision": 1.0,
+      "recall": 0.857,
+      "f1": 0.923,
+      "support": 7
+    },
+    "flagged": {
+      "precision": 1.0,
+      "recall": 0.857,
+      "f1": 0.923,
+      "support": 14
+    },
+    "cases": [
+      {
+        "id": "V01",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 1.0,
+        "findings": [],
+        "note": "common bee, in season, own region"
+      },
+      {
+        "id": "V02",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.96,
+        "findings": [],
+        "note": "giant honey bee colony, no photo, experienced observer"
+      },
+      {
+        "id": "V03",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.98,
+        "findings": [],
+        "note": "plain tiger at 1800 m in October"
+      },
+      {
+        "id": "V04",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 1.0,
+        "findings": [],
+        "note": "winter hawk moth in Pune"
+      },
+      {
+        "id": "V05",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.93,
+        "findings": [],
+        "note": "carpenter bee in November"
+      },
+      {
+        "id": "V06",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.96,
+        "findings": [],
+        "note": "lime butterfly at Munnar tea margins"
+      },
+      {
+        "id": "V07",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 1.0,
+        "findings": [],
+        "note": "rare birdwing with a photo, expert observer"
+      },
+      {
+        "id": "V08",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 1.0,
+        "findings": [],
+        "note": "cliff honey bee at Kufri in June with photo"
+      },
+      {
+        "id": "V09",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.83,
+        "findings": [
+          "LOW_RELIABILITY_OBSERVER"
+        ],
+        "note": "novice observer, common species, nothing unusual"
+      },
+      {
+        "id": "V10",
+        "gold": "implausible",
+        "predicted": "implausible",
+        "verdict": "IMPLAUSIBLE",
+        "score": 0.0,
+        "findings": [
+          "OUT_OF_SEASON",
+          "OUT_OF_RANGE",
+          "ELEVATION_MISMATCH",
+          "RARE_WITHOUT_EVIDENCE",
+          "LOW_RELIABILITY_OBSERVER"
+        ],
+        "note": "Himalayan species in Pune in January"
+      },
+      {
+        "id": "V11",
+        "gold": "implausible",
+        "predicted": "implausible",
+        "verdict": "IMPLAUSIBLE",
+        "score": 0.42,
+        "findings": [
+          "OUT_OF_RANGE",
+          "ELEVATION_MISMATCH"
+        ],
+        "note": "Himalayan bumblebee in Bengaluru"
+      },
+      {
+        "id": "V12",
+        "gold": "implausible",
+        "predicted": "implausible",
+        "verdict": "IMPLAUSIBLE",
+        "score": 0.59,
+        "findings": [
+          "OUT_OF_SEASON"
+        ],
+        "note": "birdwing in March, far out of season"
+      },
+      {
+        "id": "V13",
+        "gold": "implausible",
+        "predicted": "implausible",
+        "verdict": "IMPLAUSIBLE",
+        "score": 0.51,
+        "findings": [
+          "IMPLAUSIBLE_COUNT"
+        ],
+        "note": "500 solitary carpenter bees in one survey"
+      },
+      {
+        "id": "V14",
+        "gold": "implausible",
+        "predicted": "implausible",
+        "verdict": "IMPLAUSIBLE",
+        "score": 0.43,
+        "findings": [
+          "OUT_OF_RANGE",
+          "ELEVATION_MISMATCH"
+        ],
+        "note": "giant honey bee in Shimla"
+      },
+      {
+        "id": "V15",
+        "gold": "implausible",
+        "predicted": "implausible",
+        "verdict": "IMPLAUSIBLE",
+        "score": 0.59,
+        "findings": [
+          "IMPLAUSIBLE_COUNT"
+        ],
+        "note": "1000 plain tigers on one transect"
+      },
+      {
+        "id": "V16",
+        "gold": "implausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.79,
+        "findings": [
+          "HIGH_COUNT"
+        ],
+        "note": "hard case: 900 Asian honey bees is beyond a realistic transect count but under the 5x rule"
+      },
+      {
+        "id": "V17",
+        "gold": "duplicate",
+        "predicted": "duplicate",
+        "verdict": "LIKELY_DUPLICATE",
+        "score": 0.56,
+        "findings": [
+          "DUPLICATE_SAME_OBSERVER"
+        ],
+        "note": "same observer, same site, 5 minutes later"
+      },
+      {
+        "id": "V18",
+        "gold": "duplicate",
+        "predicted": "duplicate",
+        "verdict": "LIKELY_DUPLICATE",
+        "score": 0.53,
+        "findings": [
+          "DUPLICATE_SAME_OBSERVER"
+        ],
+        "note": "same observer re-submits the same butterflies"
+      },
+      {
+        "id": "V19",
+        "gold": "duplicate",
+        "predicted": "duplicate",
+        "verdict": "NEEDS_REVIEW",
+        "score": 0.71,
+        "findings": [
+          "LOW_RELIABILITY_OBSERVER",
+          "POSSIBLE_DOUBLE_COUNT"
+        ],
+        "note": "two observers on the same transect, 30 minutes apart (double count)"
+      },
+      {
+        "id": "V20",
+        "gold": "duplicate",
+        "predicted": "duplicate",
+        "verdict": "NEEDS_REVIEW",
+        "score": 0.88,
+        "findings": [
+          "POSSIBLE_DOUBLE_COUNT"
+        ],
+        "note": "adjacent transects 0.43 km apart, 20 minutes apart"
+      },
+      {
+        "id": "V21",
+        "gold": "duplicate",
+        "predicted": "duplicate",
+        "verdict": "LIKELY_DUPLICATE",
+        "score": 0.57,
+        "findings": [
+          "DUPLICATE_SAME_OBSERVER"
+        ],
+        "note": "same observer, same day, time missing on the new record"
+      },
+      {
+        "id": "V22",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.98,
+        "findings": [],
+        "note": "same observer at a different site 3.9 km away"
+      },
+      {
+        "id": "V23",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 1.0,
+        "findings": [],
+        "note": "same observer repeats the transect five hours later"
+      },
+      {
+        "id": "V24",
+        "gold": "plausible",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 1.0,
+        "findings": [],
+        "note": "the earlier matching record was rejected, so it must be ignored"
+      },
+      {
+        "id": "V25",
+        "gold": "review",
+        "predicted": "review",
+        "verdict": "NEEDS_REVIEW",
+        "score": 0.83,
+        "findings": [
+          "RARE_WITHOUT_EVIDENCE"
+        ],
+        "note": "rare birdwing in season but without evidence"
+      },
+      {
+        "id": "V26",
+        "gold": "review",
+        "predicted": "plausible",
+        "verdict": "PLAUSIBLE",
+        "score": 0.71,
+        "findings": [
+          "OUTSIDE_ACTIVE_HOURS",
+          "LOW_RELIABILITY_OBSERVER"
+        ],
+        "note": "hard case: plausible species but observed at 02:00, far outside activity hours"
+      }
+    ]
+  },
+  "latency": {
+    "turns": 200,
+    "repeats": 3,
+    "server_ms": {
+      "p50": 20.9,
+      "p95": 86.9,
+      "max": 265.9
+    },
+    "roundtrip_ms": {
+      "p50": 26.7,
+      "p95": 91.8,
+      "max": 272.4
+    },
+    "runs": [
+      {
+        "run": 1,
+        "server_ms": {
+          "p50": 18.9,
+          "p95": 84.6,
+          "max": 97.1
+        },
+        "roundtrip_ms": {
+          "p50": 24.6,
+          "p95": 90.6,
+          "max": 103.2
+        }
+      },
+      {
+        "run": 2,
+        "server_ms": {
+          "p50": 22.7,
+          "p95": 91.4,
+          "max": 115.4
+        },
+        "roundtrip_ms": {
+          "p50": 29.1,
+          "p95": 96.6,
+          "max": 121.1
+        }
+      },
+      {
+        "run": 3,
+        "server_ms": {
+          "p50": 20.9,
+          "p95": 92.4,
+          "max": 265.9
+        },
+        "roundtrip_ms": {
+          "p50": 27.4,
+          "p95": 98.1,
+          "max": 272.4
+        }
+      }
+    ],
+    "note": "in-process HTTP (Starlette TestClient), SQLite on local disk, single user, batch size 1"
+  },
+  "transcripts": {
+    "scenarios": 6,
+    "turns": 46,
+    "reports_saved": 7,
+    "action_status_counts": {
+      "SUCCESS": 15,
+      "PENDING_APPROVAL": 5,
+      "SIMULATED": 5,
+      "FAILED": 1
+    },
+    "intent_counts": {
+      "greet": 1,
+      "report_sighting": 9,
+      "inform": 10,
+      "affirm": 8,
+      "correct": 2,
+      "check_duplicates": 2,
+      "species_info": 1,
+      "unknown": 3,
+      "out_of_scope": 1,
+      "deny": 1,
+      "delete_request": 1,
+      "list_sightings": 1,
+      "verify_sighting": 1,
+      "review_decision": 1,
+      "export_data": 2,
+      "cancel": 1,
+      "goodbye": 1
+    }
+  }
+}
