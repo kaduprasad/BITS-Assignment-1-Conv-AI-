@@ -12,15 +12,19 @@ records are held as `PENDING_APPROVAL` for a coordinator, who can review, approv
 
 Everything runs locally and offline: rule-based NLU, no API keys, no external services, synthetic data only.
 
+GitHub repository: https://github.com/kaduprasad/BITS-Assignment-1-Conv-AI- (phase tag `assignment-1`).
+Demo video (Microsoft Stream, 16:56): [Video Project 1.mp4](https://wilpbitspilaniacin0-my.sharepoint.com/:v:/g/personal/2025aa05195_wilp_bits-pilani_ac_in/IQDYYASjdE0LQK3vtWNV-iQ4AbiQecfc600IbzhSk9mZ0O0?e=fTAa3H). Setup steps: [setup.md](setup.md).
+
 | Member | BITS ID | Module owned | Contribution |
 |---|---|---|---|
 | Prasad Pralhad Kadu (coordinator) | 2025aa05195 | All modules: NLU, dialogue manager, CLI, verification engine, storage, API, tests, report | 100% |
+| Prabhat Tomar | 2025aa05851 | Designed and reviewed functional and edge-case test scenarios; evaluated multi-turn conversation handling, duplicate detection and implausible-sighting verification; reviewed test results and metrics; documented limitations and recommendations for improving system reliability. | 100% |
 | Kongal Shivkumar | 2025aa05924 | - | - |
 | Manthena Sai Mani Koteswara Rao | 2024ad05067 | - | - |
 | Prabhat Tomar | 2025aa05851 | Designed and reviewed functional and edge-case test scenarios; evaluated multi-turn conversation handling, duplicate detection and implausible-sighting verification; reviewed test results and metrics; documented limitations and recommendations for improving system reliability. | 100% |
 
-Prasad Pralhad Kadu built, tested and demonstrated the whole system and narrates the video. The other members did not
-respond, so their fields are marked "-"; see `CONTRIBUTIONS.md`. Step by step run instructions are in `setup.md`.
+Prasad Pralhad Kadu built, tested and demonstrated the whole system and narrates the video. Prabhat Tomar designed and
+reviewed the test scenarios, evaluated the results and documented limitations. The other two members did not respond, so their fields are marked "-"; see `CONTRIBUTIONS.md`. Step by step run instructions are in `setup.md`.
 
 ## Run on another computer
 

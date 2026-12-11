@@ -13,7 +13,8 @@ Everything runs on your laptop. No internet (after the install), no API keys and
 
 ## 2. Get the code
 
-Unzip `Group42.zip` (or clone the GitHub repository) and open a terminal **inside the `Group42` folder**.
+Unzip `Group42.zip`, or clone the GitHub repository https://github.com/kaduprasad/BITS-Assignment-1-Conv-AI-
+with `git clone https://github.com/kaduprasad/BITS-Assignment-1-Conv-AI-.git`. Then open a terminal **inside the `Group42` folder**.
 This folder has `requirements.txt`, `setup.md`, `src`, `tests` and `scripts` in it.
 
 ```powershell

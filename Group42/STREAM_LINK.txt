@@ -1,2 +1,2 @@
-Group 42 Phase I demo video (Microsoft Stream): <placeholder, add the link after recording>
-GitHub repository (tag assignment-1): <placeholder, the repository is local only and has not been pushed>
+Group 42 Phase I demo video (Microsoft Stream, 16:56, presented by Prasad Pralhad Kadu): https://wilpbitspilaniacin0-my.sharepoint.com/:v:/g/personal/2025aa05195_wilp_bits-pilani_ac_in/IQDYYASjdE0LQK3vtWNV-iQ4AbiQecfc600IbzhSk9mZ0O0?e=fTAa3H
+GitHub repository (tag assignment-1): https://github.com/kaduprasad/BITS-Assignment-1-Conv-AI-

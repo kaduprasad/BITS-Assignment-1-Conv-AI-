@@ -1,16 +1,18 @@
 # Contribution matrix: Group 42
 
-**Prasad Pralhad Kadu (coordinator) built, tested, demonstrated and narrated all modules.** The other three members
-did not respond during Phase I, so their contribution fields are marked "-". Their names and registration numbers are
-kept so the group is identified as registered. The video timestamp is a placeholder until the Stream recording is
-made; commit IDs are in the GitHub repository history.
+**Prasad Pralhad Kadu (coordinator) built, tested, demonstrated and narrated all modules.** Prabhat Tomar designed and
+reviewed the test scenarios, evaluated the results and documented limitations (commit 7f9e6f4). The other two members did not respond during Phase I, so their contribution fields are
+marked "-". Their names and registration numbers are
+kept so the group is identified as registered. The whole 16:56 video is presented by Prasad:
+https://wilpbitspilaniacin0-my.sharepoint.com/:v:/g/personal/2025aa05195_wilp_bits-pilani_ac_in/IQDYYASjdE0LQK3vtWNV-iQ4AbiQecfc600IbzhSk9mZ0O0?e=fTAa3H
+Commit IDs are in the GitHub repository history: https://github.com/kaduprasad/BITS-Assignment-1-Conv-AI-/commits/main
 
 | Member | BITS ID | Contribution | Module owned | Files | Tests and evidence | Video segment |
 |---|---|---|---|---|---|---|
-| Prasad Pralhad Kadu (coordinator) | 2025aa05195 | 100% | All modules: NLU, dialogue manager, CLI, verification engine, catalogue and data, SQLite storage, FastAPI server, configuration, evidence tooling, report | All files in `src/`, `tests/`, `scripts/` | All 82 tests, transcripts T1 to T6, CLI demo, metrics, screenshots, report | 00:00 to 00:00 (placeholder) |
+| Prasad Pralhad Kadu (coordinator) | 2025aa05195 | 100% | All modules: NLU, dialogue manager, CLI, verification engine, catalogue and data, SQLite storage, FastAPI server, configuration, evidence tooling, report | All files in `src/`, `tests/`, `scripts/` | All 82 tests, transcripts T1 to T6, CLI demo, metrics, screenshots, report | 00:00 to 16:56 |
+| Prabhat Tomar | 2025aa05851 | 100% | Testing and evaluation: designed and reviewed functional and edge-case test scenarios; evaluated multi-turn conversation handling, duplicate detection and implausible-sighting verification; reviewed test results and metrics; documented limitations and recommendations for improving system reliability | `Group42/README.md` (Commit 7f9e6f4 (Group42/README.md, 11 Dec 2026), merged in PR #1 (b6f25ae)) | Test scenarios, results review, limitations | - (shown by Prasad) |
 | Kongal Shivkumar | 2025aa05924 | - | - | - | - | - |
 | Manthena Sai Mani Koteswara Rao | 2024ad05067 | - | - | - | - | - |
-| Prabhat Tomar | 2025aa05851 | - | - | - | - | - |
 
 ## Key functions and classes shown in the video
 
@@ -37,7 +39,7 @@ explain and reproduce the work.
 
 | # | Member | Registration No. | Owned source files and tasks | Contribution | Commit IDs and evidence | Signature and date |
 |---|---|---|---|---|---|---|
-| 1 | Prasad Pralhad Kadu | 2025aa05195 | All source files, tests, evaluation sets, scripts, report | 100% | GitHub commit history | Signed in the report PDF, 11 December 2026 |
-| 2 | Kongal Shivkumar | 2025aa05924 | - | - | - | - |
-| 3 | Manthena Sai Mani Koteswara Rao | 2024ad05067 | - | - | - | - |
-| 4 | Prabhat Tomar | 2025aa05851 | - | - | - | - |
+| 1 | Prasad Pralhad Kadu | 2025aa05195 | All source files, tests, evaluation sets, scripts, report | 100% | 4beeb92, fde2423, 361e23f, b6f25ae (PR #1 merge), 170d639 | Signed in the report PDF, 11 December 2026 |
+| 2 | Prabhat Tomar | 2025aa05851 | Test scenario design and review, evaluation of results and metrics, limitations and recommendations; README contribution | 100% | Commit 7f9e6f4 (Group42/README.md, 11 Dec 2026), merged in PR #1 (b6f25ae) | 11 December 2026 |
+| 3 | Kongal Shivkumar | 2025aa05924 | - | - | - | - |
+| 4 | Manthena Sai Mani Koteswara Rao | 2024ad05067 | - | - | - | - |
