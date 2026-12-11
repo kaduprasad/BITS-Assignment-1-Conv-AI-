@@ -1,6 +1,8 @@
 # PolliCheck: pollinator-habitat survey verification assistant
 
 **Group 42** | AIMLCZG521 Conversational AI | Assignment 1, Phase I
+Prasad Kadu - 2025aa05195
+Prabhat Tomar - 2025aa05851
 
 PolliCheck is a task-oriented conversational assistant for pollinator survey volunteers and coordinators. A volunteer
 reports a sighting in plain English ("I saw 12 honey bees at Vetal Hill today at 9:40"); the assistant asks for anything
