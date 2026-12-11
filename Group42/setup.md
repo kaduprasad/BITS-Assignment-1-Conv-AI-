@@ -64,6 +64,16 @@ Then open these pages in your browser:
 
 Press **Ctrl+C** in the terminal to stop the server.
 
+The web chat has three columns:
+
+* **Left, What I can do:** the 7 capabilities, each with example messages. Click an example to send it.
+* **Centre, Chat:** the conversation. Under each answer you see the action labels and a small line with the
+  intent, confidence and time in milliseconds. **New chat** starts a fresh session.
+* **Right, Live log:** each turn with its actions, newest first, and how many actions were saved in the database
+  for this session.
+
+The links at the top right open readable pages: Sightings (a table with filters, coloured verdicts and each reason), Action log (newest first, with label counts) and Health (record counts), plus the API page. Each page has a Raw JSON link if you want the plain data.
+
 On the first start the file `pollicheck.db` is created with 6 sample sightings (2 of them flagged). Delete this file
 to start again from a clean state.
 

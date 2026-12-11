@@ -816,6 +816,8 @@ def build() -> Path:
         "Destructive requests (delete) are declined; out-of-scope questions are declined while keeping the report.",
     ])
     doc.add_heading("4.4 Screenshots", 2)
+    figure(doc, shots / "web_chat_layout.png", "Web chat layout: capabilities with clickable examples (left), "
+                                               "chat (centre) and live action log (right).", 6.4)
     figure(doc, shots / "web_chat_clarification.png", "Web chat: ambiguous species and site trigger numbered "
                                                       "clarifying questions.", 5.6)
     figure(doc, shots / "web_chat_duplicate.png", "Web chat: a duplicate is held as PENDING_APPROVAL with a "

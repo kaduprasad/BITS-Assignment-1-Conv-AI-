@@ -109,7 +109,8 @@ Delete the file to reset.
 | GET | `/sightings/{id}` | One record with verdict, score and findings |
 | GET | `/actions?session_id=...` | Audit log of every action and its status label |
 | GET | `/catalogue` | Species, sites and observers (synthetic) |
-| GET | `/` | Browser chat page |
+| GET | `/` | Browser chat page: capabilities with clickable examples, chat, and live action log |
+| GET | `/view/sightings`, `/view/actions`, `/view/health` | Readable HTML pages of the same data (tables, coloured labels); each links to its raw JSON |
 
 Every backend action carries exactly one status label: `SUCCESS`, `SIMULATED` (for example external uploads and
 coordinator notifications, which are not connected in Phase I), `FAILED` (with nothing changed) or `PENDING_APPROVAL`

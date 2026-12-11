@@ -52,3 +52,13 @@ def test_filters_and_catalogue(client):
     assert {s["id"] for s in pending} == {"S-0004", "S-0006"}
     assert len(client.get("/catalogue").json()["sites"]) == 8
     assert "PolliCheck" in client.get("/").text
+
+
+def test_readable_html_views(client):
+    sightings = client.get("/view/sightings", params={"status": "pending_review"}).text
+    assert "Southern birdwing" in sightings and "Agumbe Forest Edge" in sightings and "RARE_WITHOUT_EVIDENCE" in sightings
+    client.post("/chat", json={"session_id": "view-test", "message": "delete all sightings"})
+    actions = client.get("/view/actions", params={"session_id": "view-test"}).text
+    assert "delete_records" in actions and "FAILED" in actions
+    assert "Pending review" in client.get("/view/health").text
+    assert client.get("/view/sightings", params={"status": "bogus"}).status_code == 422
